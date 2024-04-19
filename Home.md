@@ -29,3 +29,5 @@ Shows state of process that is running by users. This plugin is using [Workflow 
         * _Mobile_ - <img src="https://github.com/kinnara-digital-studio/kecak-plugins-audit-trail-overview/assets/163494849/fd34a2ae-321f-4f59-a5ad-fcd38c6c49ac" alt="font_awesome_file" width="25" height="25">
 
     * _Activities_ - Foreign key field to Process Activity Definition ID, can be multiple using ";"
+
+![Screenshot from 2024-04-19 15-06-12](https://github.com/kinnara-digital-studio/kecak-plugins-audit-trail-overview/assets/163494849/b5136567-a393-443e-8e7c-153066086d23)
